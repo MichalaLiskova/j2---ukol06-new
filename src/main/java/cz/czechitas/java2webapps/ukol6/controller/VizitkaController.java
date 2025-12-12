@@ -71,7 +71,7 @@ public class VizitkaController {
     @PostMapping("/nova")               //přídá novou soobu
     public String pridat(@ModelAttribute("vizitka") @Valid Vizitka vizitka, BindingResult bindingResult) {
         if (bindingResult.hasErrors()) {
-            return "vizitka";
+            return "formular";
         }
         vizitka.setId(null);
         vizitkaRepository.save(vizitka);
